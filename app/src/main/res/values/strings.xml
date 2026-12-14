@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Folda</string>
+    <string name="choose_file">Выбрать файл</string>
+    <string name="search_hint">Поиск добавленных файлов</string>
+    <string name="empty_files">Выберите файл через системный диалог, чтобы добавить его в список.</string>
+    <string name="empty_search">Совпадений нет.</string>
+    <string name="selection_error">Не удалось прочитать имя файла.</string>
+</resources>
