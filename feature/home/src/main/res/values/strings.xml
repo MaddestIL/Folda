@@ -1,0 +1,31 @@
+<resources>
+    <string name="choose_file">Выбрать файл</string>
+    <string name="search_hint">Поиск по имени</string>
+    <string name="search_scope">Выбранные файлы</string>
+    <string name="search_action">Поиск по выбранным файлам</string>
+    <string name="search_clear">Очистить запрос</string>
+    <string name="search_close">Закрыть поиск</string>
+    <string name="empty_files">Выберите файлы, чтобы они появились здесь.</string>
+    <string name="empty_search">Совпадений нет. Попробуйте другое имя.</string>
+    <string name="selection_error">Не все файлы удалось прочитать. Попробуйте выбрать их снова.</string>
+    <string name="reading">Читаем имена файлов…</string>
+    <string name="tab_home">Главная</string>
+    <string name="tab_files">Файлы</string>
+    <string name="tab_favorites">Избранное</string>
+    <string name="hero_title">Файлы под рукой</string>
+    <string name="recent_title">Недавние</string>
+    <string name="show_all">Все файлы</string>
+    <string name="last_archive">Последний архив</string>
+    <string name="categories">Категории</string>
+    <string name="category_count">%1$s · %2$d</string>
+    <string name="favorites_empty">В избранном пока пусто</string>
+    <string name="go_to_files">Перейти к файлам</string>
+    <string name="storage_title">Внутренняя память</string>
+    <string name="storage_values">Занято %1$s · свободно %2$s</string>
+    <string name="storage_error">Не удалось узнать объём памяти</string>
+    <string name="category_images">Изображения</string>
+    <string name="category_documents">Документы</string>
+    <string name="category_archives">Архивы</string>
+    <string name="category_other">Другие файлы</string>
+    <string name="category_clear">Сбросить категорию</string>
+</resources>

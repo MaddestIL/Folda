@@ -1,0 +1,8 @@
+<resources>
+    <color name="folda_icon_background">#BDFADD</color>
+    <color name="folda_launch_background">#F5FBF6</color>
+    <style name="Theme.Folda.Base" parent="android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@drawable/folda_launch</item>
+    </style>
+    <style name="Theme.Folda" parent="Theme.Folda.Base" />
+</resources>

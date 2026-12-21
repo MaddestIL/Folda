@@ -1,6 +1,6 @@
 # Folda
 
-Файловый менеджер для Android на Kotlin и Jetpack Compose. В версии 0.1.0 можно выбрать несколько документов через системный диалог и найти нужный по части имени.
+Файловый менеджер для Android на Kotlin и Jetpack Compose. В версии 0.2.0 доступны главная, вкладки «Файлы» и «Избранное», а также общий поиск по выбранным документам.
 
 [План до версии 1.0](docs/roadmap.md) · [Архитектура](docs/architecture.md) · [Дизайн-система](docs/design-system.md)
 
@@ -23,8 +23,9 @@ openspec validate --all --strict --no-interactive
 Открой корень проекта в Android Studio. Для сборки нужны JDK 21 и Android SDK из [конфигурации приложения](app/build.gradle.kts). На Windows выполни команды в PowerShell.
 
 ```powershell
-.\gradlew.bat :app:assembleDebug
-.\gradlew.bat :app:testDebugUnitTest :app:lintDebug
+.\gradlew.bat projects checkModuleGraph :app:assembleDebug
+.\gradlew.bat :data:files:testDebugUnitTest :feature:home:testDebugUnitTest
+.\gradlew.bat :app:lintDebug :core:designsystem:lintDebug :data:files:lintDebug :feature:home:lintDebug
 ```
 
 На macOS и Linux используй `./gradlew` с теми же задачами.

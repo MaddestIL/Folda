@@ -1,7 +1,7 @@
 schema: spec-driven
 context: |
   Folda — Android-файловый менеджер на Kotlin, Jetpack Compose и Material 3.
-  Текущая архитектура: один модуль :app, ручная передача зависимостей, MVVM с однонаправленным потоком состояния.
+  Текущая архитектура: модули :app, :feature:home, :core:designsystem, :data:files; Hilt DI, HomeViewModel с владельцем MainActivity и MVVM с однонаправленным потоком состояния.
   Артефакты пишутся на русском. Заголовки OpenSpec и SHALL/MUST/WHEN/THEN остаются на английском.
   Различай подтверждённое поведение и план. Не заявляй проверку без результата.
 rules:

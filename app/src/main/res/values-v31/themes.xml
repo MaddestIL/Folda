@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Folda" parent="Theme.Folda.Base">
+        <item name="android:windowSplashScreenBackground">@color/folda_launch_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_folda</item>
+    </style>
+</resources>

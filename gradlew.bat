@@ -19,4 +19,4 @@ exit /b 1
 
 :execute
 "%JAVA_EXE%" -Dorg.gradle.appname=gradlew -classpath "%CLASSPATH%" org.gradle.wrapper.GradleWrapperMain %*
-endlocal
+endlocal & exit /b %ERRORLEVEL%

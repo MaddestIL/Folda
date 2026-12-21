@@ -1,0 +1,17 @@
+{
+  "commit": "e4d63450e3bf588f55e47c544ed506a34795f260",
+  "files": {
+    ".agents/skills/android-architecture/SKILL.md": "96b2c5c719e1fdf17a236f618138abb91ec70a3bbd00098b213b666f6323d2e7",
+    ".agents/skills/android-compose/SKILL.md": "69f32684eb38b602192056de21c0ad96b21fe461ef067a3506bd9985abfc9d5a",
+    ".agents/skills/android-gradle/SKILL.md": "256ba3bd475d4984ae33b308ed14d7e0153e8a274969c4d4393134261041ac4f",
+    ".agents/skills/android-pipeline/SKILL.md": "5e0618e90e66d3953cd87a84eb75c670b91343f04eb48a58f196c99dbf6264c2",
+    ".agents/skills/android-review/SKILL.md": "aeed1cee2a3506717326d5a4f6f84b954df86941d7ffdb74ee7eb6d90103c835",
+    ".agents/skills/android-scaffold/SKILL.md": "cad6931bf2deb1d2eafc7a0170ca5f20e68c1f45bfad16459704cc9f2f2c462e",
+    ".agents/skills/android-testing/SKILL.md": "bb35f60c18ef1803a78de09c2c17aec706a84295c40e3d6dd14e9fd5fc99d476",
+    "docs/android-architecture-rules.md": "7072928f8a2f8948724819aa1ad0b3edbb0696c04c574e627cdc70ee67d2c976",
+    "docs/android-harness.md": "30c4c77698573ec7f71e47e479174002c0b1210d055c5a27ba4316094120154f"
+  },
+  "profiles": false,
+  "repository": "https://github.com/MaddestIL/android-harness",
+  "version": "0.1.0"
+}
